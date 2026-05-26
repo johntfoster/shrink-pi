@@ -3,10 +3,18 @@
   "version": "0.1.0",
   "description": "Local pi productivity observability, analysis, and evolving research article extension.",
   "type": "module",
-  "keywords": ["pi-package", "pi", "observability", "productivity", "telemetry"],
+  "keywords": [
+    "pi-package",
+    "pi",
+    "observability",
+    "productivity",
+    "telemetry"
+  ],
   "license": "MIT",
   "pi": {
-    "extensions": ["./extensions"]
+    "extensions": [
+      "./extensions"
+    ]
   },
   "peerDependencies": {
     "@earendil-works/pi-ai": "*",
@@ -18,5 +26,13 @@
   },
   "scripts": {
     "typecheck": "tsc --noEmit"
+  },
+  "homepage": "https://github.com/johntfoster/shrink-pi#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/johntfoster/shrink-pi.git"
+  },
+  "bugs": {
+    "url": "https://github.com/johntfoster/shrink-pi/issues"
   }
 }

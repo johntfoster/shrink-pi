@@ -1,0 +1,22 @@
+{
+  "name": "shrink-pi",
+  "version": "0.1.0",
+  "description": "Local pi productivity observability, analysis, and evolving research article extension.",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "observability", "productivity", "telemetry"],
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
